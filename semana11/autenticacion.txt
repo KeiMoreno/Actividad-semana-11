@@ -1,0 +1,13 @@
+- Qué es el login en una aplicación.
+- Por qué algunas rutas deben estar protegidas.
+- Qué tipo de información no debería exponerse públicamente.
+
+En una aplicacion un login es la pantalla de acceso en la cual un usuario puede ingresar 
+sus credenciales (usuario, correo ,contraseña o cualquier otro metodo de acceso), esta 
+sirve para verificar la identidad y asegurarse de quien ingresa es realmente la persona 
+que dice ser.
+Las rutas son como puertas de acceso a diferentes funciones de una aplicacion, si todas 
+fueran publicas cualquiera podria entrar y manipular informacion sin control.
+Dentro del tipo de informacion que no deberia ser expuesta publicamente estan : contraseñas,
+documentos de identidad, telefonos, direcciones, claves de API y datos privados de las 
+comunidad

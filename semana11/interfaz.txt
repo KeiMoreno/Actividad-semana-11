@@ -1,0 +1,14 @@
+-Formulario para crear una causa.
+-Botón para apoyar una causa.
+-Contador de apoyos.
+-Vista de causas disponibles.
+
+Tendra un espacio en el cual el usuario podrá ingresar el nombre de la causa, una breve descripción y la fecha de inicio. 
+Este formulario tendrá campos obligatorios y un botón de “Guardar causa”.
+
+Se mostrará en pantalla un listado con todas las causas registradas. Cada causa incluirá su título, descripción breve y fecha.
+
+Junto a cada causa habrá un botón que permitirá al usuario apoyarla. Al presionarlo, se incrementará el contador de apoyos.
+
+Cada causa tendrá un número visible que mostrará cuántas personas la han apoyado. Este control se actualizará automáticamente 
+al recibir nuevos apoyos.

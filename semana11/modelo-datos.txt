@@ -1,0 +1,23 @@
+Entidad: Evento
+
+Campos principales:
+- id
+- titulo
+- lugar
+- fecha
+
+Propósito:
+Registrar actividades comunitarias que se organizan en la plataforma.
+
+
+Entidad: comentario
+
+Campos principales:
+- id
+- causa_id
+- usuario
+- texto
+- fecha
+
+Propósito:
+Guardar las opiniones y aportes de los usuarios sobre las causas o eventos.
